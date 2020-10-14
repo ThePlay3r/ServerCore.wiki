@@ -8,6 +8,6 @@
 [**Releases**](https://github.com/ThePlay3r/ServerCore/releases)
 
 ### Commands & Permissions
-[**Overview**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
-[**Player Commands**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
-[**Admin Commands**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
+[**Overview**](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions#overview) <br>
+[**Player Commands**](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions#player-commands) <br>
+[**Admin Commands**](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions#admin-commands)

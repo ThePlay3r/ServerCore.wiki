@@ -6,7 +6,6 @@
 #### Do you have any issues with the plugin? <br>
 Feel free to create a new [`issue`](https://github.com/ThePlay3r/ServerCore/issues) here on GitHub, or contact me on **discord**. (`theplay3r#4553`)
 
-----
 # Navigation
 
 <details>

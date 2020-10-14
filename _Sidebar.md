@@ -1,4 +1,4 @@
-[**Home**](https://github.com/ThePlay3r/ServerCore/wiki)
+[**Home**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
 [**Spigot Page**](#)
 
 ### Setup

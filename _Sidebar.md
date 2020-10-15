@@ -1,5 +1,4 @@
 # ServerCore
-----
 [**Home**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
 [**Spigot Page**](#)
 

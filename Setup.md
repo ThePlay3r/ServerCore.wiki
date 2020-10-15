@@ -5,7 +5,9 @@
 ### Main setup
 **1.** Put the latest `ServerCore.jar` into your `plugins/` folder. <br>
 **2.** Restart the server. <br>
-**3.** You're done!
+**3.** Set the `settings.default-world` in `ServerCore/config.yml` to your main world, to avoid any misfunctions.
+**4.** If you had to change the name of the world, restart the server.
+**5.** You're done!
 
 ----
 ### MySQL Setup

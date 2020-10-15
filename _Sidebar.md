@@ -1,6 +1,7 @@
-# ServerCore
+# ServerCore Wiki
 [**Home**](https://github.com/ThePlay3r/ServerCore/wiki) <br>
-[**Spigot Page**](#)
+[**Spigot Page**](#) <br>
+[**MC-Market Page**](#)
 
 ### 🔧 Setup
 [**PLJRApi Setup**](https://github.com/ThePlay3r/PLJRApi/wiki) <br>

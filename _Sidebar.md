@@ -4,7 +4,7 @@
 
 ### 🔧 Setup
 [**PLJRApi Setup**](https://github.com/ThePlay3r/PLJRApi/wiki) <br>
-[**Plugin Setup**](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions)
+[**Plugin Setup**](https://github.com/ThePlay3r/ServerCore/wiki/Setup)
 
 ### 📥 Download
 [**PLJRApi Download**](https://github.com/ThePlay3r/PLJRApi/releases/latest) <br>

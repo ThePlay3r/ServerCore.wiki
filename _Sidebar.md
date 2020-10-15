@@ -4,8 +4,8 @@
 [**Spigot Page**](#)
 
 ### 🔧 Setup
-[`PLJRApi Setup`](https://github.com/ThePlay3r/PLJRApi/wiki) <br>
-[`Plugin Setup`](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions)
+[**PLJRApi Setup**](https://github.com/ThePlay3r/PLJRApi/wiki) <br>
+[**Plugin Setup**](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions)
 
 ### 📥 Download
 [**PLJRApi Download**](https://github.com/ThePlay3r/PLJRApi/releases/latest) <br>
@@ -18,5 +18,5 @@
 [**Admin Commands**](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions#admin-commands)
 
 ### 📁 Configuration
-[`Default Configuration`](https://github.com/ThePlay3r/ServerCore/blob/master/src/main/resources/config.yml) <br>
-[`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+[**Default Configuration**](https://github.com/ThePlay3r/ServerCore/blob/master/src/main/resources/config.yml) <br>
+[**General Usage**](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)

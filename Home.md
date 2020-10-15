@@ -12,7 +12,7 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/ServerCore/issu
  <summary>🔧 Setup</summary>
 
 **|** [`PLJRApi Setup`](https://github.com/ThePlay3r/PLJRApi/wiki) <br>
-**|** [`Plugin Setup`](https://github.com/ThePlay3r/ServerCore/wiki/Commands-And-Permissions)
+**|** [`Plugin Setup`](https://github.com/ThePlay3r/ServerCore/wiki/Setup)
 </details>
 
 <details>

@@ -206,8 +206,8 @@ Command for showing list of warps available to player.
 `/warps`
 
 ----
-# Admin COmmands
-These command are intended to be used by admins. <br>
+# Admin Commands
+These commands are intended to be used by admins. <br>
 
 ----
 #### `/adelhome <player> <home>`

@@ -37,6 +37,7 @@
   - [`/relore <line> <text>`](#relore-line-text)
   - [`/rename <name>`](#rename-name)
   - [`/servercore spy`](#servercore-spy)
+  - [`/servercore reload`](#servercore-reload)
   - [`/setspawn`](#setspawn)
   - [`/setwarp <name>`](#setwarp-name)
   - [`/delwarp <name>`](#delwarp-name)
@@ -529,6 +530,18 @@ Allows you to see all commands of players.
 
 **Example**: <br>
 `/servercore spy`
+
+----
+#### `/servercore reload`
+**Permission**: <br>
+servercore.servercore.use <br>
+servercore.servercore.use.reload
+
+**Description**: <br>
+Reloads the configuration.
+
+**Example**: <br>
+`/servercore reload`
 
 ----
 #### `/setspawn`

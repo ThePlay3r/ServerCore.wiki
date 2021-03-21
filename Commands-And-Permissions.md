@@ -684,7 +684,7 @@ Set's your walking speed.
 **Permission**: <br>
 servercore.wspeed.use.others
 
-**Description**:
+**Description**: <br>
 Set's walking speed of player.
 
 **Arguments**: <br>
@@ -699,7 +699,7 @@ Set's walking speed of player.
 **Permission**: <br>
 servercore.tpall.use
 
-**Description**:
+**Description**: <br>
 Teleport's all players to sender of this command.
 
 **Example**: <br>

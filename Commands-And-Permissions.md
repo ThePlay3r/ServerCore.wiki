@@ -49,6 +49,7 @@
   - [`/tphere <player>`](#tphere-player)
   - [`/wspeed <speed>`](#wspeed-speed)
   - [`/wspeed <player> <speed>`](#wspeed-player-speed)
+  - [`/tpall`](#tpall)
 
 ----
 # Player Commands
@@ -692,3 +693,14 @@ Set's walking speed of player.
 
 **Example**: <br>
 `/wspeed 9hx 10`
+
+----
+#### `/tpall`
+**Permission**: <br>
+servercore.tpall.use
+
+**Description**:
+Teleport's all players to sender of this command.
+
+**Example**: <br>
+`/tpall`
